@@ -1,0 +1,16 @@
+/* RunOnAuto brand tokens */
+:root {
+  --roa-blue: #2563EB;
+  --roa-navy: #0B1220;
+  --roa-slate: #334155;
+  --roa-steel: #64748B;
+  --roa-mist: #94A3B8;
+  --roa-white: #F1F5F9;
+  --roa-cyan: #7DD3FC;
+  --roa-green: #10B981;
+  --roa-radius-lg: 24px;
+  --roa-shadow-panel: 0 24px 80px rgba(2, 8, 23, .28);
+}
+.roa-logo { display: inline-flex; align-items: center; gap: 14px; }
+.roa-btn-primary { background: var(--roa-blue); color: white; border-radius: 999px; padding: 14px 22px; font-weight: 700; }
+.roa-btn-secondary { background: transparent; color: var(--roa-white); border: 1px solid rgba(241,245,249,.35); border-radius: 999px; padding: 14px 22px; font-weight: 700; }

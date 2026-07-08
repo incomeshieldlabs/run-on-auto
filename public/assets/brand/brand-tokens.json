@@ -1,0 +1,27 @@
+{
+  "brand": "RunOnAuto",
+  "tagline": "Put Your Business on Autopilot.",
+  "descriptor": "AI Automation Consultants",
+  "colors": {
+    "blue": "#2563EB",
+    "navy": "#0B1220",
+    "slate": "#334155",
+    "steel": "#64748B",
+    "mist": "#94A3B8",
+    "white": "#F1F5F9",
+    "cyan": "#7DD3FC",
+    "green": "#10B981"
+  },
+  "typography": {
+    "primary": "Inter",
+    "secondary": "Sora",
+    "fallback": "Arial, sans-serif"
+  },
+  "assets": {
+    "logoHorizontalDark": "/assets/brand/runonauto-logo-horizontal-dark.svg",
+    "logoHorizontalLight": "/assets/brand/runonauto-logo-horizontal-light.svg",
+    "mark": "/assets/brand/runonauto-mark.svg",
+    "favicon": "/favicon.svg",
+    "ogImage": "/assets/social/runonauto-og-image.png"
+  }
+}

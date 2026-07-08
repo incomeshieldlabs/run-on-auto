@@ -1,0 +1,26 @@
+# dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# local environment
+.env.local
+.env.*.local
+
+# logs
+*.log
+
+# TypeScript incremental cache
+*.tsbuildinfo
+
+# local demo/runtime persistence
+data/*.json
+data/*.json.bak
+!data/.gitkeep
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.claude/

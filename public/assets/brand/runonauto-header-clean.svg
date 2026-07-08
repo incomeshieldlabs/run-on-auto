@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="190" viewBox="0 0 760 190" role="img" aria-label="RunOnAuto AI Automation Consultants logo">
+  <g transform="translate(20 34) scale(0.9)">
+    <defs>
+      <linearGradient id="roaHeaderBlue" x1="18" y1="18" x2="110" y2="114" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#38BDF8"/>
+        <stop offset="0.55" stop-color="#0EA5E9"/>
+        <stop offset="1" stop-color="#0284C7"/>
+      </linearGradient>
+    </defs>
+    <path d="M24 24h46c23 0 38 13 38 32 0 16-10 28-27 31l31 35H83L55 89H43v33H24V24z" fill="#F8FAFC"/>
+    <path d="M43 41v30h26c12 0 19-6 19-15s-7-15-19-15H43z" fill="#173042"/>
+    <path d="M18 47h30l62 75H80L18 47z" fill="url(#roaHeaderBlue)"/>
+    <path d="M18 76h24l37 46H55L18 76z" fill="#F8FAFC" opacity="0.96"/>
+    <path d="M62 24h18l-21 20H41L62 24z" fill="#7DD3FC"/>
+  </g>
+  <text x="158" y="84" font-family="Inter, Sora, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="1.2" fill="#F8FAFC">RUNONAUTO</text>
+  <text x="160" y="122" font-family="Inter, Sora, Arial, sans-serif" font-size="16" font-weight="500" letter-spacing="3.8" fill="#CBD5E1">AI AUTOMATION CONSULTANTS</text>
+</svg>
